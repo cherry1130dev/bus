@@ -1,0 +1,31 @@
+# Arduino IDE / arduino-cli build outputs
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.eep
+*.partitions.bin
+*.bootloader.bin
+*.with_bootloader.bin
+
+# PlatformIO / VS Code / Editor metadata
+.pio/
+.vscode/
+.idea/
+*.code-workspace
+
+# Temporary & backup files
+*.tmp
+*.bak
+*.log
+*~
+
+# Windows OS junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Optional local overrides if created manually
+SmartBusSystem/secrets.h
